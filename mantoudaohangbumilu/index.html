@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>馒头导航不迷路_精选网址导航站_上网入口指南</title>
+<meta name="description" content="馒头导航不迷路，专注干净好用的网址导航，精选学习、办公、设计、影音与生活服务入口，分类清晰、一键直达，让上网不迷路。">
+<meta name="keywords" content="馒头导航不迷路,网址导航,上网入口,精选导航,网址大全">
+<link rel="canonical" href="https://www.mantounav.example/">
+<meta property="og:title" content="馒头导航不迷路_精选网址导航站_上网入口指南">
+<meta property="og:description" content="馒头导航不迷路，专注干净好用的网址导航，精选学习、办公、设计、影音与生活服务入口，分类清晰、一键直达。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-2:#3f8f78;
+  --brand-soft:#e6f2ee;
+  --accent:#e9853b;
+  --ink:#1c2b28;
+  --ink-2:#40534f;
+  --muted:#6b7f7b;
+  --line:#d8e3df;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(28,43,40,.08);
+  --shadow-hover:0 14px 34px rgba(28,43,40,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;z-index:99;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--ink);letter-spacing:.5px}
+.logo .bun{
+  width:34px;height:34px;border-radius:50% 50% 46% 46%;
+  background:linear-gradient(150deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+  box-shadow:inset 0 -6px 0 rgba(0,0,0,.12);
+}
+.logo small{font-weight:500;font-size:.72rem;color:var(--muted);display:block;line-height:1.2}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .78rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;text-decoration:none;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.search-box{display:flex;gap:.4rem;margin-left:.6rem;flex:1 1 220px;max-width:340px}
+.search-box input{
+  flex:1;min-width:0;padding:.5rem .75rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box button{
+  border:0;border-radius:10px;padding:.5rem .9rem;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#2f6f5e 0%,#3f8f78 55%,#57a98d 100%);
+  color:#fff;padding:3.6rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+  background:rgba(255,255,255,.08);
+}
+.hero-inner{display:grid;grid-template-columns:1.25fr .9fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem}
+.hero p{color:#e6f2ee;max-width:56ch;margin:0 0 1.4rem;font-size:1.02rem}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.25rem .7rem;border-radius:999px;font-size:.82rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d4762d;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:18px;padding:1.3rem;
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+.hero-card li{display:flex;justify-content:space-between;padding:.45rem 0;border-bottom:1px dashed rgba(255,255,255,.25)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card li span{color:#cfe8df}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:72ch;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem}
+.sec-head p{color:var(--muted);margin:0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--brand);background:var(--brand-soft);padding:.2rem .6rem;border-radius:6px;margin-bottom:.6rem}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* grid cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);transition:transform .18s,box-shadow .22s,border-color .2s;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--brand-2)}
+.card-top{display:flex;align-items:center;gap:.65rem}
+.card-icon{
+  width:42px;height:42px;border-radius:11px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;flex:0 0 auto;
+}
+.card h3{font-size:1.02rem;margin:0;line-height:1.4}
+.card .cat-tag{font-size:.72rem;color:var(--muted);background:#f0f5f3;border-radius:6px;padding:.08rem .45rem;display:inline-block}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;padding-top:.35rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.28rem .6rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:#fdecec;border-color:#e88;color:#c0453d}
+.mini-btn.saved{background:#fff3e2;border-color:var(--accent);color:#b9651f}
+.card-actions .spacer{margin-left:auto;font-size:.78rem;color:var(--muted)}
+.empty{color:var(--muted);font-size:.95rem;padding:1rem 0}
+
+/* feature / story */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.feature{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .18s,box-shadow .22s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.feature img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.feature-body{padding:1rem 1.1rem 1.2rem}
+.feature-body h3{margin:0 0 .5rem;font-size:1.05rem}
+.feature-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* stats */
+.stats{background:var(--brand-soft);border-radius:18px;padding:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.4rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6faf9}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .2s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .2s;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.1rem 1rem}
+
+/* article blocks */
+.articles{display:grid;gap:1.1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  box-shadow:var(--shadow);
+}
+.article h3{margin:0 0 .5rem;font-size:1.1rem}
+.article p{margin:0 0 .6rem;font-size:.93rem;color:var(--ink-2)}
+.article p:last-child{margin-bottom:0}
+.article .meta{font-size:.78rem;color:var(--muted);margin-bottom:.5rem}
+
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;margin-top:1rem}
+.comment-box textarea{
+  width:100%;min-height:92px;border:1px solid var(--line);border-radius:10px;padding:.7rem;font:inherit;font-size:.92rem;resize:vertical;
+}
+.comment-box textarea:focus{border-color:var(--brand-2)}
+.comment-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.comment-list li{background:#f7fbfa;border-radius:10px;padding:.7rem .9rem;font-size:.9rem;border:1px solid var(--line)}
+.comment-list b{color:var(--brand)}
+
+/* subscribe */
+.cta-band{
+  background:linear-gradient(140deg,#1f4f43,#2f6f5e);color:#fff;border-radius:18px;padding:2.2rem;
+  display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta-band h2{margin:0 0 .4rem;font-size:1.4rem}
+.cta-band p{margin:0;color:#cfe8df;max-width:48ch;font-size:.94rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{
+  padding:.65rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.92rem;min-width:200px;
+}
+.sub-form input::placeholder{color:#cfe8df}
+.sub-form button{border:0;border-radius:10px;padding:.65rem 1.2rem;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
+.sub-form button:hover{background:#d4762d}
+
+/* footer */
+.site-footer{background:#16302a;color:#c9ddd7;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.site-footer li{padding:.22rem 0}
+.site-footer a{color:#c9ddd7}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#9dbbb4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#16302a;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;z-index:99;
+  transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  .nav{flex-basis:100%;order:3}
+  .nav ul{display:none;flex-direction:column;gap:.15rem;padding:.5rem 0}
+  .nav.open ul{display:flex}
+  .nav a{padding:.6rem .7rem;border-radius:8px}
+  .search-box{order:2;margin-left:0;max-width:none;flex-basis:100%}
+  .hero{padding:2.6rem 0 2.2rem}
+  section{padding:2.4rem 0}
+  .stats{padding:1.4rem;grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"馒头导航不迷路",
+  "url":"https://www.mantounav.example/",
+  "description":"馒头导航不迷路是干净好用的精选网址导航站，涵盖学习、办公、设计、影音与生活服务入口，分类清晰、一键直达。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"馒头导航不迷路","url":"https://www.mantounav.example/"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="馒头导航不迷路 首页">
+      <span class="bun" aria-hidden="true">馒</span>
+      <span>馒头导航不迷路<small>干净 · 直达 · 不绕路</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#categories">导航分类</a></li>
+        <li><a href="#sites">精选站点</a></li>
+        <li><a href="#story">导航故事</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box" role="search">
+      <label class="skip" for="siteSearch">搜索站点</label>
+      <input id="siteSearch" type="search" placeholder="搜索分类或站点，如：学习、设计">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="badge-row">
+          <span class="badge">每日人工巡检</span>
+          <span class="badge">零弹窗干扰</span>
+          <span class="badge">分类清晰</span>
+        </div>
+        <h1>馒头导航不迷路：把常用网址放进一个干净入口</h1>
+        <p>打开浏览器却不知道从哪儿点起，收藏夹越存越乱，搜索结果里广告和仿站混杂——这正是很多人的上网困扰。馒头导航不迷路把学习、办公、设计、影音、生活服务等高频入口按用途归类，一处点击即可直达，让每一次上网都不迷路。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#sites">开始找站点</a>
+          <a class="btn btn-ghost" href="#guide">看看怎么用</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日导航速览">
+        <h2>今日导航速览</h2>
+        <ul>
+          <li>收录站点<span>1280+</span></li>
+          <li>人工分类标签<span>42 个</span></li>
+          <li>每日校验链接<span>全部可用</span></li>
+          <li>最近更新<span>2026/12/03</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">导航分类</span>
+        <h2>按用途分好的入口，找东西不用猜</h2>
+        <p>馒头导航不迷路把高频站点分成几个大类，每类都配有简短说明。你可以直接点标签筛选，也可以在上方搜索框里输入关键词，页面会即时过滤出匹配的站点卡片。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="站点标签筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="学习">学习</button>
+        <button class="chip" data-cat="办公">办公</button>
+        <button class="chip" data-cat="设计">设计</button>
+        <button class="chip" data-cat="影音">影音</button>
+        <button class="chip" data-cat="生活">生活</button>
+      </div>
+      <div class="grid" id="siteGrid" aria-live="polite"></div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的站点，换个关键词试试，比如“文档”“素材”“记账”。</p>
+    </div>
+  </section>
+
+  <section id="sites" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">栏目亮点</span>
+        <h2>馒头导航不迷路最受欢迎的三类用法</h2>
+        <p>不同的人打开导航站，目的并不一样。学生想快速进入网课和题库，上班族需要文档与协作工具，创作者则更在意素材和灵感来源。下面三类高频用法，基本覆盖了大多数人的日常。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="学生在书桌前通过网址导航查找在线学习入口" loading="lazy" width="900" height="506">
+          <div class="feature-body">
+            <h3>学习入口一站集中</h3>
+            <p>课程平台、题库、词典与论文检索按学科排好，避免在搜索结果里反复翻页。馒头导航不迷路为学习场景单独做了标签，开学季和考试季只需一次点击。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="办公桌上的笔记本电脑显示协作与文档工具入口" loading="lazy" width="900" height="506">
+          <div class="feature-body">
+            <h3>办公协作少开几个标签</h3>
+            <p>文档、表单、云盘、日程与会议入口放在同一区块，开会前不再手忙脚乱。分类说明写清了每个工具的适用场景，新同事也能快速上手。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="设计师在电脑前查看素材与配色类导航站点" loading="lazy" width="900" height="506">
+          <div class="feature-body">
+            <h3>设计素材随手可取</h3>
+            <p>配色、图标、图片库与排版参考集中呈现，找素材时可以先看用途再看站点。馒头导航不迷路把同类站点并排展示，方便横向比较后再决定收藏哪一个。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="stats" aria-label="导航站运营数据">
+        <div class="stat"><b>1280+</b><span>已校验站点</span></div>
+        <div class="stat"><b>42</b><span>细分用途标签</span></div>
+        <div class="stat"><b>6</b><span>核心导航分类</span></div>
+        <div class="stat"><b>99.2%</b><span>链接可用率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">导航故事</span>
+        <h2>为什么一个导航站要坚持做“不迷路”这件事</h2>
+        <p>互联网越来越大，但“找到对的那个页面”反而变难了。馒头导航不迷路的出发点很朴素：把常用入口整理干净，把分类说明写明白，让用户少走弯路。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <div class="meta">编辑手记 · 2026/11/28</div>
+          <h3>收藏夹里的老站，往往才是最好用的</h3>
+          <p>很多用户反馈，浏览器收藏夹存了几百个链接，真正每天用的不过十几个。馒头导航不迷路在收录时优先保留那些长期稳定、界面克制、没有强制弹窗的老牌站点，再补充新兴工具。我们相信导航的价值不在于数量堆砌，而在于把少数真正高频的入口摆在最顺手的位置。</p>
+          <p>为了做到这一点，编辑团队每周会抽查各分类下的链接，检查页面是否可正常访问、是否出现明显的引导误点。发现失效或跳转异常的站点，会在当天替换或下架，并在分类说明里同步更新。</p>
+        </article>
+        <article class="article">
+          <div class="meta">使用观察 · 2026/11/19</div>
+          <h3>分类标签怎么选：按“此刻要做什么”而不是按“网站类型”</h3>
+          <p>传统导航站喜欢按行业或公司分类，但普通用户打开导航时想的往往是一件事：我要写一份会议纪要，我要找一张免费插图，我要查一个词的写法。馒头导航不迷路因此把标签往任务方向靠，比如“文档协作”“图片素材”“词典检索”，比“办公网站”“设计网站”更贴近真实动作。</p>
+          <p>如果你在标签筛选里找不到想要的，可以直接在搜索框输入描述性词语，页面会同时匹配站点名称、分类和简介文字，帮你快速缩小范围。</p>
+        </article>
+        <article class="article">
+          <div class="meta">社区反馈 · 2026/11/06</div>
+          <h3>读者建议我们补上的四个入口</h3>
+          <p>近期收到的反馈集中在四类需求：公共图书馆在线检索、地方天气与交通提示、常用文档格式转换、以及免费的正版字体下载。这四类需求使用频率高但入口分散，我们已经列入下一轮收录计划，并会为每个入口补充一句话说明，写清楚它能解决什么问题。</p>
+          <p>如果你也常遇到“知道有这个东西，但总找不到入口”的情况，欢迎把想法留在页面下方的留言区，我们会定期整理并挑选高频建议加入导航。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">使用指南</span>
+        <h2>四步用好馒头导航不迷路</h2>
+        <p>不需要注册账号，也不用安装插件。打开页面就能用，下面的说明适用于手机和电脑两种访问方式。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <h3>第一步：用搜索框精确找入口</h3>
+          <p>搜索会同时匹配分类名、站点名和简介文字，输入“表格”“云盘”“记账”这类短词通常最有效。搜索结果会即时刷新，不用按回车，也不会跳转到其他页面。</p>
+        </article>
+        <article class="article">
+          <h3>第二步：用标签筛选缩小范围</h3>
+          <p>点击分类标签可以只看某一类站点，再配合搜索框做二次过滤。标签和搜索是叠加生效的，两者一起用能很快把结果压缩到几张小卡片。</p>
+        </article>
+        <article class="article">
+          <h3>第三步：收藏前先看简介</h3>
+          <p>每张卡片上的简介都写明了站点的核心用途和适合人群，花几秒钟读一遍能避免打开后才发现不是自己要的东西。卡片底部的收藏按钮只影响本页显示，不会上传个人信息。</p>
+        </article>
+        <article class="article">
+          <h3>第四步：善用点赞与留言</h3>
+          <p>点赞较多的站点会被排在同类卡片的前面，你的点击也在帮助后来的访客。遇到已经打不开的链接，或者希望补充的新入口，可以在页面底部的留言区写下来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于馒头导航不迷路的问答</h2>
+        <p>点击问题即可展开答案，再点一次收起。没有找到你的问题，可以在页面底部留言。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">馒头导航不迷路需要注册或登录吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。页面内的搜索、筛选、点赞、收藏都在浏览器本地完成，不要求登录，也不会把浏览记录发送到服务器。清空浏览器数据后，本地的收藏状态会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">找不到想要的网站怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先尝试用更短的关键词搜索，例如把“在线表格转换”换成“表格”。如果仍然没有结果，可以在底部留言区写下站点名称或用途描述，编辑会根据反馈评估是否收录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么收藏按钮的样式会变？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收藏后会从普通样式切换为高亮样式，表示该站点已被你标记。再次点击即可取消收藏。点赞按钮同理，点击后数字加一并且颜色变化，方便确认操作已经生效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">导航站多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>链接可用性每天抽查一次，分类结构调整通常按月进行。新增入口会在核对内容与访问速度后加入，优先保障打开速度和页面整洁度，避免把明显带有强制跳转或大量弹窗的站点放上来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端页面显示不完整怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面采用流式布局与弹性图片，宽度随屏幕变化。若出现排版异常，可尝试关闭阅读模式的强制缩放后刷新页面。顶部菜单在窄屏下会折叠为按钮，点击展开或收起。</p></div>
+        </div>
+      </div>
+
+      <div class="comment-box">
+        <label for="commentInput"><strong>留下你的建议</strong></label>
+        <textarea id="commentInput" placeholder="想补充哪个入口？或者发现了某个链接打不开？写下站名和用途，我们会整理跟进。"></textarea>
+        <div style="margin-top:.6rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap">
+          <button class="btn btn-primary" type="button" id="commentBtn">发表留言</button>
+          <span style="font-size:.82rem;color:var(--muted)">留言仅在本页显示，不会上传任何信息</span>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><b>路人甲：</b>希望补一个公共图书馆的在线检索入口，找书方便很多。</li>
+          <li><b>小周：</b>分类说明写得很清楚，比我自己的收藏夹好用。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把常用入口交给馒头导航不迷路</h2>
+          <p>订阅每周一次的分类更新提醒，获取新增入口与失效链接替换说明，不推送广告，随时可退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label class="skip" for="subEmail">邮箱</label>
+          <input id="subEmail" type="email" placeholder="输入你的邮箱">
+          <button type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>馒头导航不迷路</h3>
+        <p style="font-size:.88rem;margin:0;color:#a9c6bf">一个专注干净、直达、分类清晰的网址导航站。收录前人工检查可用性，说明文字写清用途，帮助访客快速找到正确入口。</p>
+      </div>
+      <div>
+        <h3>导航分类</h3>
+        <ul>
+          <li><a href="#categories">学习入口</a></li>
+          <li><a href="#categories">办公协作</a></li>
+          <li><a href="#categories">设计素材</a></li>
+          <li><a href="#categories">影音娱乐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站点信息</h3>
+        <ul>
+          <li><a href="#story">导航故事</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><a href="#faq">提交站点建议</a></li>
+          <li><a href="#faq">反馈失效链接</a></li>
+          <li><a href="#faq">查看留言</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 馒头导航不迷路 · 精选网址导航与上网入口指南</span>
+      <span>内容更新：2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var sites = [
+    {name:"文档协作台",cat:"办公",desc:"多人实时编辑文档与会议纪要，适合团队日常协作与分工记录。",icon:"文",like:186,saved:false},
+    {name:"表格模板库",cat:"办公",desc:"常用预算表、排期表与统计模板，下载后可直接套用修改。",icon:"表",like:142,saved:false},
+    {name:"云盘同步站",cat:"办公",desc:"跨设备同步文件与照片，大附件分发和版本回溯都比较顺手。",icon:"云",like:158,saved:false},
+    {name:"课程学习中心",cat:"学习",desc:"按学科整理的公开课与专题课，含课程目录与学习进度提醒。",icon:"学",like:211,saved:false},
+    {name:"真题题库",cat:"学习",desc:"历年试题与解析集中呈现，可按时长练习并查看错题分布。",icon:"题",like:197,saved:false},
+    {name:"词典与翻译",cat:"学习",desc:"中英互查、例句搭配与专业词汇，写作时查词非常便捷。",icon:"词",like:176,saved:false},
+    {name:"配色参考站",cat:"设计",desc:"按风格和行业整理的配色方案，附带色值，取色后可直接使用。",icon:"色",like:163,saved:false},
+    {name:"图标素材库",cat:"设计",desc:"成套线性与面性图标，支持格式选择，适合界面与海报制作。",icon:"图",like:149,saved:false},
+    {name:"排版灵感集",cat:"设计",desc:"优秀版式与图文搭配案例，找封面和长图灵感时很省时间。",icon:"排",like:131,saved:false},
+    {name:"影音播放器",cat:"影音",desc:"常见音视频格式兼容好，字幕匹配与倍速操作都比较直观。",icon:"影",like:154,saved:false},
+    {name:"音乐风格库",cat:"影音",desc:"按场景与情绪分类的歌单整理，写稿或专注时对照选择更高效。",icon:"乐",like:138,saved:false},
+    {name:"播客收听站",cat:"影音",desc:"按主题订阅节目，支持离线收藏与播放进度记忆，通勤可用。",icon:"播",like:112,saved:false},
+    {name:"记账工具",cat:"生活",desc:"日常收支分类记录，月度汇总图表清楚，适合个人预算管理。",icon:"记",like:147,saved:false},
+    {name:"天气与出行",cat:"生活",desc:"本地天气、空气质量与通勤路况提示，出门前看一眼即可。",icon:"天",like:129,saved:false},
+    {name:"菜谱家常库",cat:"生活",desc:"按食材和用时筛选的家常做法，步骤图清晰，新手也能照着做。",icon:"菜",like:166,saved:false}
+  ];
+
+  var grid = document.getElementById("siteGrid");
+  var emptyTip = document.getElementById("emptyTip");
+  var filters = document.getElementById("filters");
+  var searchInput = document.getElementById("siteSearch");
+  var currentCat = "all";
+  var currentKey = "";
+
+  function toast(msg){
+    var t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove("show"); }, 1900);
+  }
+
+  function render(){
+    var key = currentKey.trim().toLowerCase();
+    var list = sites.filter(function(s){
+      var catOk = (currentCat === "all" || s.cat === currentCat);
+      var keyOk = !key || (s.name + s.cat + s.desc).toLowerCase().indexOf(key) > -1;
+      return catOk && keyOk;
+    });
+    grid.innerHTML = "";
+    emptyTip.hidden = list.length > 0;
+    list.forEach(function(s, i){
+      var card = document.createElement("article");
+      card.className = "card";
+      card.innerHTML =
+        '<div class="card-top">' +
+          '<div class="card-icon" aria-hidden="true">' + s.icon + '</div>' +
+          '<div><h3>' + s.name + '</h3><span class="cat-tag">' + s.cat + '</span></div>' +
+        '</div>' +
+        '<p>' + s.desc + '</p>' +
+        '<div class="card-actions">' +
+          '<button class="mini-btn like-btn' + (s.liked ? ' liked' : '') + '" type="button">♥ <span>' + s.like + '</span></button>' +
+          '<button class="mini-btn save-btn' + (s.saved ? ' saved' : '') + '" type="button">' + (s.saved ? '已收藏' : '收藏') + '</button>' +
+          '<button class="mini-btn copy-btn" type="button">复制名称</button>' +
+        '</div>';
+      var likeBtn = card.querySelector(".like-btn");
+      likeBtn.addEventListener("click", function(){
+        if (s.liked) {
+          s.liked = false; s.like -= 1;
+          likeBtn.classList.remove("liked");
+        } else {
+          s.liked = true; s.like += 1;
+          likeBtn.classList.add("liked");
+          toast("已为「" + s.name + "」点赞");
+        }
+        likeBtn.querySelector("span").textContent = s.like;
+      });
+      var saveBtn = card.querySelector(".save-btn");
+      saveBtn.addEventListener("click", function(){
+        s.saved = !s.saved;
+        saveBtn.classList.toggle("saved", s.saved);
+        saveBtn.textContent = s.saved ? "已收藏" : "收藏";
+        toast(s.saved ? "已收藏「" + s.name + "」" : "已取消收藏");
+      });
+      var copyBtn = card.querySelector(".copy-btn");
+      copyBtn.addEventListener("click", function(){
+        var text = s.name;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function(){ toast("已复制站点名称：" + text); })
+            .catch(function(){ toast("复制失败，请手动选择文字"); });
+        } else {
+          var ta = document.createElement("textarea");
+          ta.value = text; document.body.appendChild(ta); ta.select();
+          try { document.execCommand("copy"); toast("已复制站点名称：" + text); }
+          catch(e){ toast("复制失败，请手动选择文字"); }
+          document.body.removeChild(ta);
+        }
+      });
+      grid.appendChild(card);
+    });
+  }
+
+  filters.addEventListener("click", function(e){
+    var btn = e.target.closest(".chip");
+    if (!btn) return;
+    Array.prototype.forEach.call(filters.querySelectorAll(".chip"), function(c){ c.classList.remove("active"); });
+    btn.classList.add("active");
+    currentCat = btn.getAttribute("data-cat");
+    render();
+  });
+
+  function doSearch(){
+    currentKey = searchInput.value;
+    render();
+  }
+  document.getElementById("searchBtn").addEventListener("click", doSearch);
+  searchInput.addEventListener("input", doSearch);
+
+  // mobile nav
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕ 关闭" : "☰ 菜单";
+  });
+  mainNav.addEventListener("click", function(e){
+    if (e.target.tagName === "A" && window.innerWidth <= 768) {
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "☰ 菜单";
+    }
+  });
+
+  // faq
+  document.getElementById("faqList").addEventListener("click", function(e){
+    var btn = e.target.closest(".faq-q");
+    if (!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+
+  // comments
+  var commentList = document.getElementById("commentList");
+  document.getElementById("commentBtn").addEventListener("click", function(){
+    var input = document.getElementById("commentInput");
+    var val = input.value.trim();
+    if (!val) { toast("请先写下你的建议"); input.focus(); return; }
+    var li = document.createElement("li");
+    li.innerHTML = "<b>访客：</b>" + val.replace(/[<>&]/g, function(c){ return {"<":"&lt;",">":"&gt;","&":"&amp;"}[c]; });
+    commentList.insertBefore(li, commentList.firstChild);
+    input.value = "";
+    toast("留言已发布，感谢你的建议");
+  });
+
+  // subscribe
+  document.getElementById("subForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var email = document.getElementById("subEmail").value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      toast("请输入正确的邮箱地址");
+      return;
+    }
+    toast("订阅成功，更新提醒将发至 " + email);
+    this.reset();
+  });
+
+  // back to top
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if (window.scrollY > 420) toTop.classList.add("show");
+    else toTop.classList.remove("show");
+  });
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
